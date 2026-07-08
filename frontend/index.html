@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bro-sh | Browse Shield</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="float float-a"></div>
+      <div class="float float-b"></div>
+      <div class="float float-c"></div>
+
+      <header id="hero-panel" class="panel hero-panel">
+        <div id="hero-copy" class="hero-copy">
+          <p class="eyebrow">bro-sh playground</p>
+          <h1>Build a feed that feels like sunshine, not static.</h1>
+          <p class="hero-text">
+            This little demo imagines social media as a bright toy world where
+            you can soften noisy content, lift up kind posts, and animate every
+            section one container at a time.
+          </p>
+          <div class="hero-actions">
+            <button id="spark-button" class="cta-button">Boost the good vibes</button>
+            <button id="shuffle-button" class="ghost-button">Shuffle the feed</button>
+          </div>
+        </div>
+
+        <div id="hero-mascot" class="hero-mascot">
+          <div class="avatar-frame">
+            <img
+              id="hero-avatar"
+              src="./assets/avatar-front.jpg"
+              alt="User avatar"
+              class="hero-avatar"
+            />
+            <span class="avatar-badge">you</span>
+          </div>
+          <div id="speech-bubble" class="speech-bubble">Protect your scroll, Kate</div>
+        </div>
+      </header>
+
+      <main class="dashboard-grid">
+        <section id="idea-cloud" class="panel dashboard-header idea-panel">
+          <div class="section-title">
+            <p class="eyebrow">My fav</p>
+            <h2>Filters posts might have</h2>
+          </div>
+          <div id="idea-cloud-grid" class="idea-cloud-grid fav-tabs">
+            <button class="idea-pill active" type="button" data-tab="kind creators">kind creators</button>
+            <button class="idea-pill" type="button" data-tab="small wins">small wins</button>
+            <button class="idea-pill" type="button" data-tab="soft visuals">soft visuals</button>
+            <button class="idea-pill" type="button" data-tab="log off cues">log off cues</button>
+          </div>
+          <p id="fav-subtitle" class="fav-subtitle">Tag a post with the kinds of energy you want more of.</p>
+          <p class="dash-tip">Tap anywhere in this card to reshuffle the feed.</p>
+          <div id="post-tag-cloud" class="tag-cloud">
+            <span class="tag-pill">gentle humor</span>
+            <span class="tag-pill">friend update</span>
+            <span class="tag-pill">creative boost</span>
+            <span class="tag-pill">nature break</span>
+            <span class="tag-pill">no metrics</span>
+            <span class="tag-pill">healing timeline</span>
+            <span class="tag-pill">rest reminder</span>
+            <span class="tag-pill">mutual support</span>
+          </div>
+        </section>
+
+        <section id="mood-meter" class="panel mood-panel">
+          <div class="section-title">
+            <p class="eyebrow">Mood meter</p>
+            <h2>Your feed weather</h2>
+          </div>
+          <div class="meter-wrap">
+            <div id="meter-ring" class="meter-ring">
+              <div id="meter-core" class="meter-core">
+                <span id="meter-score">76%</span>
+                <small>calm</small>
+              </div>
+            </div>
+            <div id="mood-tags" class="mood-tags">
+              <button id="mood-kindness" class="mood-pill mood-pill-kindness" type="button">kindness up</button>
+              <button id="mood-comparison" class="mood-pill mood-pill-comparison" type="button">comparison down</button>
+              <button id="mood-scroll-breaks" class="mood-pill mood-pill-scroll" type="button">scroll breaks on</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="filter-station" class="panel filter-panel">
+          <div class="section-title">
+            <p class="eyebrow">Filter station</p>
+            <h2>Choose the energy</h2>
+          </div>
+          <div class="chip-row">
+            <button class="filter-chip active" data-filter="all">All posts</button>
+            <button class="filter-chip" data-filter="uplift">Uplift</button>
+            <button class="filter-chip" data-filter="quiet">Quiet</button>
+            <button class="filter-chip" data-filter="chaos">Too much</button>
+          </div>
+          <div id="slider-garden" class="slider-garden">
+            <div class="slider-card">
+              <label for="shield-range">Kindness shield</label>
+              <input id="shield-range" type="range" min="0" max="100" value="76" />
+            </div>
+            <div class="slider-card">
+              <label for="pause-range">Pause reminders</label>
+              <input id="pause-range" type="range" min="0" max="100" value="58" />
+            </div>
+          </div>
+
+          <div id="health-connector" class="health-connector">
+            <div class="section-title connector-title">
+              <p class="eyebrow">Health connect</p>
+              <h2>Prototype connection flow</h2>
+            </div>
+            <p class="connector-note">
+              UI behaves like a simple one-tap health app sync. For prototype testing, you can
+              optionally paste an Oura personal token and pull your latest sleep/readiness.
+            </p>
+            <div class="connector-row">
+              <button id="quick-connect-button" class="cta-button" type="button">Quick connect health app</button>
+              <span id="connector-status" class="connector-status">Not connected yet</span>
+            </div>
+            <div class="oura-box">
+              <label for="oura-token-input">Oura personal access token (prototype only)</label>
+              <input
+                id="oura-token-input"
+                type="password"
+                placeholder="oura_pat_xxx..."
+                autocomplete="off"
+              />
+              <div class="connector-row">
+                <button id="oura-fetch-button" class="ghost-button" type="button">Fetch Oura readiness</button>
+                <small id="oura-result" class="oura-result">No wearable data pulled yet.</small>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="feed-playground" class="panel feed-panel">
+          <div class="section-title">
+            <p class="eyebrow">Feed playground</p>
+            <h2>Test content blocks</h2>
+          </div>
+          <div id="feed-grid" class="feed-grid">
+            <article class="feed-card uplift" data-type="uplift" data-motion="hop">
+              <div class="card-badge">uplift</div>
+              <h3>Friend shares a tiny win</h3>
+              <p>
+                "Walked outside instead of doom scrolling for an hour. The sky
+                was doing its best."
+              </p>
+            </article>
+
+            <article class="feed-card quiet" data-type="quiet" data-motion="drift">
+              <div class="card-badge">quiet</div>
+              <h3>Gentle creator check-in</h3>
+              <p>
+                "Muted trending audio today. Posting soft things and logging
+                off early."
+              </p>
+            </article>
+
+            <article class="feed-card chaos" data-type="chaos" data-motion="wobble">
+              <div class="card-badge">too much</div>
+              <h3>Comparison spiral bait</h3>
+              <p>
+                "Everybody is richer, fitter, glowing harder, and somehow also
+                awake at 5 a.m."
+              </p>
+            </article>
+
+            <article class="feed-card uplift" data-type="uplift" data-motion="spin-pop">
+              <div class="card-badge">uplift</div>
+              <h3>Creative mutuals collab post</h3>
+              <p>
+                "Two artists made a silly sticker pack about hydration and
+                boundaries."
+              </p>
+            </article>
+
+            <article class="feed-card chaos" data-type="chaos" data-motion="shake">
+              <div class="card-badge">too much</div>
+              <h3>Hot take overload</h3>
+              <p>
+                "Every opinion is urgent, every reaction is louder than the
+                last, and your shoulders notice first."
+              </p>
+            </article>
+
+            <article class="feed-card quiet" data-type="quiet" data-motion="breathe">
+              <div class="card-badge">quiet</div>
+              <h3>Slow-scroll reminder</h3>
+              <p>
+                "A good feed can leave room for breath, boredom, and your own
+                thoughts."
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
